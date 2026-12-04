@@ -34,7 +34,7 @@
 ## 🧠 About Me
 
 - 🚀 Running **[@gotocodes](https://gotocodes.vercel.app/)** — a developer community of 10K+ CS students
-- 🔒 Built **[IPChat](https://ipchat.in)** — 50K+ users, AES-256-GCM E2E encrypted
+- 🔒 Built **[IPChat](https://ipchat.in)** — AES-256-GCM E2E encrypted
 - 🤖 ML side: XGBoost, OpenCV, MediaPipe, LLM integrations
 - 🔨 Ship → Learn → Share → Repeat
 
