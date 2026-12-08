@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FF7A00&center=true&vCenter=true&width=700&height=45&lines=Shipping+real+products+%F0%9F%9A%80;Developer+by+day,+Creator+by+night;Full+Stack+%7C+MERN+%7C+ML+%7C+LLMs;Founder+%40gotocodes+%E2%80%94+10K%2B+on+Instagram;Building+in+public.+Learning+in+public." alt="Typing SVG"/>
 
-<br/><br/>
+<br/>
 
 <!-- Badges -->
 <a href="https://gotocodes.vercel.app/">
@@ -17,13 +17,8 @@
   <img src="https://img.shields.io/badge/%40gotocodes%20%C2%B7%2010K%2B-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 &nbsp;
-&nbsp;
 <img src="https://komarev.com/ghpvc/?username=Siddharth22GIT&style=for-the-badge&color=FF7A00&label=PROFILE+VIEWS"/>
-
-</div>
-
-<div align="center">
-
+<br/>
 <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
 
 </div>
