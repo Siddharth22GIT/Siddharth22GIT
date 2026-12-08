@@ -25,13 +25,12 @@
 
 </div>
 
----
 <div align="center">
 
 <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
 
 </div>
----
+
 <table width="100%">
 <tr>
 <td width="55%" valign="top">
