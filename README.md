@@ -17,9 +17,6 @@
   <img src="https://img.shields.io/badge/%40gotocodes%20%C2%B7%2010K%2B-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 &nbsp;
-<a href="https://ipchat.in">
-  <img src="https://img.shields.io/badge/ipchat.in%20%C2%B7%2050K%2B%20users-22c55e?style=for-the-badge&logo=matrix&logoColor=white"/>
-</a>
 &nbsp;
 <img src="https://komarev.com/ghpvc/?username=Siddharth22GIT&style=for-the-badge&color=FF7A00&label=PROFILE+VIEWS"/>
 
